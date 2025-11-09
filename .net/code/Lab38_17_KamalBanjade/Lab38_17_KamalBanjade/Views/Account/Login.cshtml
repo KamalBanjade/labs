@@ -1,0 +1,28 @@
+﻿@model Lab38_17_KamalBanjade.Models.LoginViewModel
+@{
+    Layout = null;
+}
+<link href="~/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
+
+<div class="container mt-5">
+    <h3>Login</h3>
+    <form asp-action="Login" method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="mb-3">
+            <label asp-for="Email" class="form-label"></label>
+            <input asp-for="Email" class="form-control" />
+            <span asp-validation-for="Email" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Password" class="form-label"></label>
+            <input asp-for="Password" class="form-control" />
+            <span asp-validation-for="Password" class="text-danger"></span>
+        </div>
+        <div class="form-check mb-3">
+            <input asp-for="RememberMe" class="form-check-input" />
+            <label class="form-check-label" asp-for="RememberMe"></label>
+        </div>
+        <button type="submit" class="btn btn-primary">Login</button>
+        <a href="@Url.Action("Register")" class="btn btn-link">Register</a>
+    </form>
+</div>

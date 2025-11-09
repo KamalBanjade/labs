@@ -1,0 +1,13 @@
+﻿@{
+    Layout = null;
+}
+<h2>@TempData["FullName"]</h2>
+<h2>@TempData["Age"]</h2>
+@if (TempData["FullName"] != null)
+{
+    <a asp-action="DeleteSession">Delete Session</a>
+}
+else
+{
+    <span>No Session Found</span>
+}

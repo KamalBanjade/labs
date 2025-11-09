@@ -1,0 +1,13 @@
+﻿@model Lab26_17_KamalBanjade.Models.StudentDetails
+@{
+    Layout = null;
+}
+<form asp-action="Create" method="post">
+    <label>Name</label>
+    <input asp-for="Name" /><br />
+    <label>Address</label>
+    <input asp-for="Address" /><br />
+    <label>Email</label>
+    <input asp-for="Email" type="email" /><br />
+    <button type="submit">Submit</button>
+</form>

@@ -1,0 +1,9 @@
+PS C:\Users\kamal\OneDrive\Desktop\sixth Sem\Compiler\lab\lab07> bison -d calc.y
+>> 
+PS C:\Users\kamal\OneDrive\Desktop\sixth Sem\Compiler\lab\lab07> gcc calc.tab.c -o calc.exe
+>> 
+PS C:\Users\kamal\OneDrive\Desktop\sixth Sem\Compiler\lab\lab07> ./calc.exe
+>> 
+Enter arithmetic expressions (e.g., 3 + 4 * 2), end with Ctrl+D:
+3 + 4 * 2
+Result: 11

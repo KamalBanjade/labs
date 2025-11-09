@@ -1,0 +1,22 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSRF Demo - ASP.NET Core MVC</title>
+</head>
+<body>
+    <h2>CSRF Protection Example</h2>
+    <form asp-action="Index" asp-controller="SecureForm" method="post">
+        @Html.AntiForgeryToken()
+        <label>Enter a message:</label>
+        <input type="text" name="message" required />
+        <button type="submit">Submit</button>
+    </form>
+    @if (ViewBag.Message != null)
+    {
+        <p style="color:green"><strong>@ViewBag.Message</strong></p>
+    }
+</body>
+</html>

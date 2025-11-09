@@ -1,0 +1,23 @@
+﻿@model Lab41_17_KamalBanjade.Models.RegistrationDetails
+@{
+    Layout = null;
+}
+<form asp-action="Register" method="post">
+    <h2>Register</h2>
+    Email:<input type="email" asp-for="email" placeholder="Enter your email" /><br />
+    <span asp-validation-for="email" class="text-danger"></span><br />
+    Age:<input type="number" asp-for="age" placeholder="Enter your age" /><br />
+    <span asp-validation-for="age" class="text-danger"></span><br />
+    Code:<input type="text" asp-for="code" placeholder="Enter your code" /><br />
+    <span asp-validation-for="code" class="text-danger"></span><br />
+    Password:<input type="password" asp-for="password" placeholder="Enter your password" /><br />
+    <span asp-validation-for="password" class="text-danger"></span><br />
+    Confirm Password:<input type="password" asp-for="confirmPassword" placeholder="Confirm your password" /><br />
+    <span asp-validation-for="confirmPassword" class="text-danger"></span><br />
+    Numeric Value:<input type="number" asp-for="numericValue" placeholder="Enter a numeric value" /><br />
+    <span asp-validation-for="numericValue" class="text-danger"></span><br />
+    <input type="submit" value="Register" />
+</form>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

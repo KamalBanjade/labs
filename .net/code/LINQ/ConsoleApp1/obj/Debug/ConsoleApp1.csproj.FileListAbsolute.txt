@@ -1,0 +1,8 @@
+C:\Users\kamal\source\repos\LINQ\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\kamal\source\repos\LINQ\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\kamal\source\repos\LINQ\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\kamal\source\repos\LINQ\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\kamal\source\repos\LINQ\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\kamal\source\repos\LINQ\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\kamal\source\repos\LINQ\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
+C:\Users\kamal\source\repos\LINQ\ConsoleApp1\obj\Debug\ConsoleApp1.exe.config

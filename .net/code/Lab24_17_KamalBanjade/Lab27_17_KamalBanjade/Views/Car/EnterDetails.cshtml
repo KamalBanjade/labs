@@ -1,0 +1,13 @@
+﻿@model Lab27_17_KamalBanjade.Models.Car
+@{
+    Layout = null;
+}
+<form asp-action="EnterDetails" method="post">
+    <label>Car Name:</label>
+    <input asp-for="CarName" /><br />
+    <label>Model No:</label>
+    <input asp-for="ModelNo" /><br />
+    <label>Color:</label>
+    <input asp-for="Color" /><br />
+    <button type="submit">Submit</button>
+</form>

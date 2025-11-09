@@ -1,0 +1,46 @@
+﻿@using System.Data
+<h2>Enter Your Details</h2>
+<form asp-action="Create" method="post">
+    <div>
+        <input type="text" name="Name" id="Name" placeholder="Enter your name" />
+    </div>
+    <div>
+        <input type="number" name="Age" id="Age" placeholder="Enter your age" />
+    </div>
+    <div>
+        <input type="text" name="Gender" id="Gender" placeholder="Enter your gender" />
+    </div>
+    <div>
+        <input type="text" name="Country" id="Country" placeholder="Enter your country" />
+    </div>
+    <div>
+        <input type="submit" value="Submit" />
+    </div>
+    <h2>@TempData["Message"]</h2>
+</form>
+
+<h2>Student List</h2>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Country</th>
+        </tr>
+    </thead>
+    <tbody>
+        @{
+            DataTable dt = (DataTable)ViewBag.Students;
+        }
+        @for (int i = 0; i < dt.Rows.Count; i++)
+        {
+            <tr>
+                <td>@dt.Rows[i][1]</td>
+                <td>@dt.Rows[i][2]</td>
+                <td>@dt.Rows[i][3]</td>
+                <td>@dt.Rows[i][4]</td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,93 @@
+﻿@model Lab33_17_KamalBanjade.Models.RegisterModel
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form with jQuery Validation</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form id="registrationForm" asp-action="Register" method="post" autocomplete="off">
+        <div>
+            <label>Username:</label>
+            <input asp-for="Username" id="username" name="username" />
+            <span asp-validation-for="Username" style="color:red"></span>
+            <span id="uMsg" style="color:red"></span>
+        </div>
+        <div>
+            <label>Number (only digits allowed):</label>
+            <input asp-for="Number" id="number" name="number" />
+            <span asp-validation-for="Number" style="color:red"></span>
+            <span id="nMsg" style="color:red"></span>
+        </div>
+        <div>
+            <label>Password (exactly 8 chars):</label>
+            <input asp-for="Password" id="password" type="password" maxlength="8" />
+            <span asp-validation-for="Password" style="color:red"></span>
+            <span id="pMsg" style="color:red"></span>
+        </div>
+        <div>
+            <label>Confirm Password:</label>
+            <input asp-for="ConfirmPassword" id="confirmPassword" type="password" maxlength="8" />
+            <span asp-validation-for="ConfirmPassword" style="color:red"></span>
+            <span id="cMsg" style="color:red"></span>
+        </div>
+        <div>
+            <button type="submit">Register</button>
+        </div>
+    </form>
+    @if (ViewBag.Message != null)
+    {
+        <h3 style="color:green">@ViewBag.Message</h3>
+    }
+    <script>
+        $(function () {
+            $('#registrationForm').submit(function (e) {
+                let isValid = true;
+
+                if ($('#username').val().trim() === '') {
+                    $('#uMsg').text('Username is required.');
+                    isValid = false;
+                } else {
+                    $('#uMsg').text('');
+                }
+
+                if (!/^\d+$/.test($('#number').val())) {
+                    $('#nMsg').text('Enter digits only.');
+                    isValid = false;
+                } else {
+                    $('#nMsg').text('');
+                }
+
+                if ($('#password').val().length !== 8) {
+                    $('#pMsg').text('Password must be exactly 8 characters.');
+                    isValid = false;
+                } else if ($('#password').val() === '') {
+                    $('#pMsg').text('Password is required.');
+                    isValid = false;
+                } else {
+                    $('#pMsg').text('');
+                }
+
+                if ($('#password').val() !== $('#confirmPassword').val()) {
+                    $('#cMsg').text('Passwords do not match.');
+                    isValid = false;
+                } else if ($('#confirmPassword').val() === '') {
+                    $('#cMsg').text('Confirm Password is required.');
+                    isValid = false;
+                } else {
+                    $('#cMsg').text('');
+                }
+
+                if (!isValid) e.preventDefault();
+            });
+        });
+    </script>
+    @section Scripts {
+        <partial name="_ValidationScriptsPartial" />
+    }
+</body>
+</html>

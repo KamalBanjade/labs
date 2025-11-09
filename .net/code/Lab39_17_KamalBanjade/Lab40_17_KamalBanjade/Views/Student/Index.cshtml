@@ -1,0 +1,6 @@
+﻿@model string
+@{
+    Layout = null;
+}
+<h2>Without Cache: @DateTime.Now.ToLongTimeString()</h2>
+<h2>With Cache: @Model</h2>

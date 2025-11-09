@@ -1,0 +1,418 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDC55A65-D003-40CC-B87C-54B28707420C}|Lab23_17_KamalBanjade\\Lab23_17_KamalBanjade.csproj|c:\\users\\kamal\\source\\repos\\lab04_17_kamalbanjade\\lab23_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDC55A65-D003-40CC-B87C-54B28707420C}|Lab23_17_KamalBanjade\\Lab23_17_KamalBanjade.csproj|solutionrelative:lab23_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B417597-37B0-4563-85A5-E23007D614C3}|Lab22_17_KamalBanjade\\Lab22_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab22_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B417597-37B0-4563-85A5-E23007D614C3}|Lab22_17_KamalBanjade\\Lab22_17_KamalBanjade.csproj|solutionrelative:lab22_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F2407B-E8E5-4402-ACF2-D57E9A0FBFCB}|Lab16_17_KamalBanjade\\Lab16_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab16_17_kamalbanjade\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C1F2407B-E8E5-4402-ACF2-D57E9A0FBFCB}|Lab16_17_KamalBanjade\\Lab16_17_KamalBanjade.csproj|solutionrelative:lab16_17_kamalbanjade\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE89E8C2-3D42-403F-AD37-FE3A5688C336}|Lab21_17_KamalBanjade\\Lab21_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab21_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE89E8C2-3D42-403F-AD37-FE3A5688C336}|Lab21_17_KamalBanjade\\Lab21_17_KamalBanjade.csproj|solutionrelative:lab21_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__Mssqllocaldb/kathforddb/True/SqlTable/dbo.tblStudent.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F81C0E0-60CA-47F6-B12C-6B108C692EB8}|Lab15_17_KamalBanjade\\Lab15_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab15_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F81C0E0-60CA-47F6-B12C-6B108C692EB8}|Lab15_17_KamalBanjade\\Lab15_17_KamalBanjade.csproj|solutionrelative:lab15_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D30E1A-963C-4AC0-B944-BDAAAE46F83A}|Lab20_17_KamalBanjade\\Lab20_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab20_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D30E1A-963C-4AC0-B944-BDAAAE46F83A}|Lab20_17_KamalBanjade\\Lab20_17_KamalBanjade.csproj|solutionrelative:lab20_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DA059EE-4045-491F-A797-CD456FCE4FD3}|Lab14_17_KamalBanjade\\Lab14_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab14_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DA059EE-4045-491F-A797-CD456FCE4FD3}|Lab14_17_KamalBanjade\\Lab14_17_KamalBanjade.csproj|solutionrelative:lab14_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EA5A382-0DC7-4BD9-B474-C92FB3477CB6}|Lab19_17_KamalBanjade\\Lab19_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab19_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EA5A382-0DC7-4BD9-B474-C92FB3477CB6}|Lab19_17_KamalBanjade\\Lab19_17_KamalBanjade.csproj|solutionrelative:lab19_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE470A5-6207-4969-B326-B5ACA891A135}|Lab13_17_KamalBanjade\\Lab13_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab13_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE470A5-6207-4969-B326-B5ACA891A135}|Lab13_17_KamalBanjade\\Lab13_17_KamalBanjade.csproj|solutionrelative:lab13_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6E69677-84B8-43CA-8295-B2FBBC77D5A2}|Lab18_17_KamalBanjade\\Lab18_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab18_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6E69677-84B8-43CA-8295-B2FBBC77D5A2}|Lab18_17_KamalBanjade\\Lab18_17_KamalBanjade.csproj|solutionrelative:lab18_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A553D2E-6EC8-4655-A440-B28B1B08778E}|Lab12_17_KamalBanjade\\Lab12_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab12_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A553D2E-6EC8-4655-A440-B28B1B08778E}|Lab12_17_KamalBanjade\\Lab12_17_KamalBanjade.csproj|solutionrelative:lab12_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BA183DB-1F39-48EC-9ED7-27A88A013B46}|Lab17_17_KamalBanjade\\Lab17_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab17_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BA183DB-1F39-48EC-9ED7-27A88A013B46}|Lab17_17_KamalBanjade\\Lab17_17_KamalBanjade.csproj|solutionrelative:lab17_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1F2407B-E8E5-4402-ACF2-D57E9A0FBFCB}|Lab16_17_KamalBanjade\\Lab16_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab16_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1F2407B-E8E5-4402-ACF2-D57E9A0FBFCB}|Lab16_17_KamalBanjade\\Lab16_17_KamalBanjade.csproj|solutionrelative:lab16_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45FF8DDE-7571-4058-8D44-62BCEB86E06E}|Lab11_17_KamalBanjade\\Lab11_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab11_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FF8DDE-7571-4058-8D44-62BCEB86E06E}|Lab11_17_KamalBanjade\\Lab11_17_KamalBanjade.csproj|solutionrelative:lab11_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E720CF88-E4F1-42A4-9BBC-7B4B95AED967}|Lab10_17_KamalBanjade\\Lab10_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab10_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E720CF88-E4F1-42A4-9BBC-7B4B95AED967}|Lab10_17_KamalBanjade\\Lab10_17_KamalBanjade.csproj|solutionrelative:lab10_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35837930-95AE-4CFF-9DA9-D9D2363C330C}|Lab09_17_KamalBanjade\\Lab09_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab09_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35837930-95AE-4CFF-9DA9-D9D2363C330C}|Lab09_17_KamalBanjade\\Lab09_17_KamalBanjade.csproj|solutionrelative:lab09_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AD297A5-1665-40B8-8441-C601344ECC1C}|Lab08_17_KamalBanjade\\Lab08_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab08_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AD297A5-1665-40B8-8441-C601344ECC1C}|Lab08_17_KamalBanjade\\Lab08_17_KamalBanjade.csproj|solutionrelative:lab08_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58AD9000-39E6-40CB-AFF8-3AADAFC92B85}|Lab07_17_KamalBanjade\\Lab07_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab07_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58AD9000-39E6-40CB-AFF8-3AADAFC92B85}|Lab07_17_KamalBanjade\\Lab07_17_KamalBanjade.csproj|solutionrelative:lab07_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5F0B3-8851-4AB9-836F-407E3483C822}|Lab046_17_KamalBanjade\\Lab06_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab046_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5F0B3-8851-4AB9-836F-407E3483C822}|Lab046_17_KamalBanjade\\Lab06_17_KamalBanjade.csproj|solutionrelative:lab046_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5F0B3-8851-4AB9-836F-407E3483C822}|Lab046_17_KamalBanjade\\Lab046_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab046_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5F0B3-8851-4AB9-836F-407E3483C822}|Lab046_17_KamalBanjade\\Lab046_17_KamalBanjade.csproj|solutionrelative:lab046_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940E088F-B6E1-4C84-ACC6-4BBC48C42B23}|Lab04_17_KamalBanjade\\Lab04_17_KamalBanjade.csproj|C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\lab04_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940E088F-B6E1-4C84-ACC6-4BBC48C42B23}|Lab04_17_KamalBanjade\\Lab04_17_KamalBanjade.csproj|solutionrelative:lab04_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab23_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab23_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab23_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab23_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:33:42.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab16_17_KamalBanjade\\App.config",
+              "RelativeDocumentMoniker": "Lab16_17_KamalBanjade\\App.config",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab16_17_KamalBanjade\\App.config",
+              "RelativeToolTip": "Lab16_17_KamalBanjade\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-13T15:24:04.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab22_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab22_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab22_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab22_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:24:03.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.tblStudent.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__Mssqllocaldb/kathforddb/True/SqlTable/dbo.tblStudent.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__Mssqllocaldb/kathforddb/True/SqlTable/dbo.tblStudent.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-13T14:10:00.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab21_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab21_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab21_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab21_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwFQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T14:08:51.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab20_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab20_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab20_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab20_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T13:52:29.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab19_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab19_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab19_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab19_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:51:02.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab17_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab17_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab17_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab17_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:30:34.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab15_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab15_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab15_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab15_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T11:49:03.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab18_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab18_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab18_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab18_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwB8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:37:55.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab14_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab14_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab14_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab14_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:18:07.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab16_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab16_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab16_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab16_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T11:52:43.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab13_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab13_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab13_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab13_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:12:10.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab12_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab12_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab12_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab12_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T11:50:11.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab10_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab10_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab10_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab10_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T11:43:39.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab11_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab11_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab11_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab11_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T11:46:04.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab09_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab09_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab09_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab09_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T11:39:13.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab08_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab08_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab08_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab08_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T11:36:15.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab07_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab07_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab07_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab07_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T11:30:23.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab046_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab046_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab046_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab046_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T11:24:11.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab046_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab046_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab046_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab046_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T09:07:46.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab04_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab04_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab04_17_KamalBanjade\\Lab04_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab04_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T06:07:21.883Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 2788,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

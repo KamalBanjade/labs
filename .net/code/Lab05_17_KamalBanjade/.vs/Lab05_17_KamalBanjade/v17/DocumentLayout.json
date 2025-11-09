@@ -1,0 +1,67 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kamal\\source\\repos\\Lab05_17_KamalBanjade\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45FDD242-1AD6-4818-9CC2-86D0427DE54A}|Lab05_17_KamalBanjade\\Lab05_17_KamalBanjade.csproj|c:\\users\\kamal\\source\\repos\\lab05_17_kamalbanjade\\lab05_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45FDD242-1AD6-4818-9CC2-86D0427DE54A}|Lab05_17_KamalBanjade\\Lab05_17_KamalBanjade.csproj|solutionrelative:lab05_17_kamalbanjade\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kamal\\source\\repos\\Lab05_17_KamalBanjade\\Lab05_17_KamalBanjade\\Program.cs",
+              "RelativeDocumentMoniker": "Lab05_17_KamalBanjade\\Program.cs",
+              "ToolTip": "C:\\Users\\kamal\\source\\repos\\Lab05_17_KamalBanjade\\Lab05_17_KamalBanjade\\Program.cs",
+              "RelativeToolTip": "Lab05_17_KamalBanjade\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T11:18:17.859Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 2788,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

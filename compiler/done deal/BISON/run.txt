@@ -1,0 +1,5 @@
+PS C:\Users\kamal\OneDrive\Desktop\labs\compiler\done deal\BISON> bison -d expr.y
+PS C:\Users\kamal\OneDrive\Desktop\labs\compiler\done deal\BISON> gcc expr.tab.c -o expr.exe
+PS C:\Users\kamal\OneDrive\Desktop\labs\compiler\done deal\BISON> ./expr.exe
+Enter expression: (a+b)-c
+Valid Expression!

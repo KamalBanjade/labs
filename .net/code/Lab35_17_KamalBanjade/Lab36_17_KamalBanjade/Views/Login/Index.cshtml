@@ -1,0 +1,13 @@
+﻿@model Lab36_17_KamalBanjade.Models.LoginModel
+@{
+    Layout = null;
+}
+<form asp-action="Index" method="post">
+    Username: <input asp-for="Username" /><br />
+    Password: <input asp-for="Password" type="password" /><br />
+    <input type="submit" value="Login" />
+</form>
+@if (ViewBag.Message != null)
+{
+    <p><strong>@ViewBag.Message</strong></p>
+}

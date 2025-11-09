@@ -1,0 +1,21 @@
+C:\Users\kamal\OneDrive\Desktop\sixth Sem\Compiler\lab\lab04\flex>flex first.l
+
+C:\Users\kamal\OneDrive\Desktop\sixth Sem\Compiler\lab\lab04\flex>gcc lex.yy.c -o first
+
+C:\Users\kamal\OneDrive\Desktop\sixth Sem\Compiler\lab\lab04\flex>first < Add.c
+Keyword: int
+Identifier: sum
+Operator: (
+Keyword: int
+Identifier: a
+Operator: ,
+Keyword: int
+Identifier: b
+Operator: )
+Operator: {
+Keyword: return
+Identifier: a
+Operator: +
+Identifier: b
+Operator: ;
+Operator: }

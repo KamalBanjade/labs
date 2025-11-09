@@ -1,0 +1,8 @@
+C:\Users\kamal\source\repos\LINQ\ORM\bin\Debug\ORM.exe.config
+C:\Users\kamal\source\repos\LINQ\ORM\bin\Debug\ORM.exe
+C:\Users\kamal\source\repos\LINQ\ORM\bin\Debug\ORM.pdb
+C:\Users\kamal\source\repos\LINQ\ORM\obj\Debug\ORM.csproj.AssemblyReference.cache
+C:\Users\kamal\source\repos\LINQ\ORM\obj\Debug\ORM.csproj.CoreCompileInputs.cache
+C:\Users\kamal\source\repos\LINQ\ORM\obj\Debug\ORM.exe
+C:\Users\kamal\source\repos\LINQ\ORM\obj\Debug\ORM.pdb
+C:\Users\kamal\source\repos\LINQ\ORM\obj\Debug\ORM.exe.config

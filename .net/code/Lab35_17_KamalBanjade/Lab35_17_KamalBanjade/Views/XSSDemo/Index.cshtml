@@ -1,0 +1,14 @@
+﻿@model Lab35_17_KamalBanjade.Models.CommentModel
+@{
+    Layout = null;
+}
+<form asp-action="Index" method="post">
+    <label>Enter your comment:</label>
+    <input asp-for="Comment" />
+    <input type="submit" value="Submit" />
+</form>
+@if (!string.IsNullOrEmpty(Model?.Comment))
+{
+    <h3>Safe output (encoded): @Model.Comment</h3>
+    <h3>Raw output (unsafe!): @Html.Raw(Model.Comment)</h3>
+}

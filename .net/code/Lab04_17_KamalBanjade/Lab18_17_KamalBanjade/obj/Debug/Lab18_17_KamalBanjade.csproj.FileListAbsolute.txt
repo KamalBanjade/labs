@@ -1,0 +1,7 @@
+C:\Users\kamal\source\repos\Lab04_17_KamalBanjade\Lab18_17_KamalBanjade\bin\Debug\Lab18_17_KamalBanjade.exe.config
+C:\Users\kamal\source\repos\Lab04_17_KamalBanjade\Lab18_17_KamalBanjade\bin\Debug\Lab18_17_KamalBanjade.exe
+C:\Users\kamal\source\repos\Lab04_17_KamalBanjade\Lab18_17_KamalBanjade\bin\Debug\Lab18_17_KamalBanjade.pdb
+C:\Users\kamal\source\repos\Lab04_17_KamalBanjade\Lab18_17_KamalBanjade\obj\Debug\Lab18_17_KamalBanjade.csproj.AssemblyReference.cache
+C:\Users\kamal\source\repos\Lab04_17_KamalBanjade\Lab18_17_KamalBanjade\obj\Debug\Lab18_17_KamalBanjade.csproj.CoreCompileInputs.cache
+C:\Users\kamal\source\repos\Lab04_17_KamalBanjade\Lab18_17_KamalBanjade\obj\Debug\Lab18_17_KamalBanjade.exe
+C:\Users\kamal\source\repos\Lab04_17_KamalBanjade\Lab18_17_KamalBanjade\obj\Debug\Lab18_17_KamalBanjade.pdb

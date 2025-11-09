@@ -1,0 +1,13 @@
+﻿@model Lab25_17_KamalBanjade.Models.Data
+@{
+    Layout = null;
+}
+<form asp-action="Calculate" method="post">
+    <label>Principal Amount:</label>
+    <input asp-for="Principal" type="number" /><br />
+    <label>Rate of Interest (%):</label>
+    <input asp-for="Rate" type="number" /><br />
+    <label>Time (in years):</label>
+    <input asp-for="Time" type="number" /><br />
+    <button type="submit">Calculate</button>
+</form>

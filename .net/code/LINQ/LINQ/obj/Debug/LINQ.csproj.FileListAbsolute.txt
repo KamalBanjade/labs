@@ -1,0 +1,8 @@
+C:\Users\kamal\source\repos\LINQ\LINQ\bin\Debug\LINQ.exe.config
+C:\Users\kamal\source\repos\LINQ\LINQ\bin\Debug\LINQ.exe
+C:\Users\kamal\source\repos\LINQ\LINQ\bin\Debug\LINQ.pdb
+C:\Users\kamal\source\repos\LINQ\LINQ\obj\Debug\LINQ.csproj.AssemblyReference.cache
+C:\Users\kamal\source\repos\LINQ\LINQ\obj\Debug\LINQ.csproj.CoreCompileInputs.cache
+C:\Users\kamal\source\repos\LINQ\LINQ\obj\Debug\LINQ.exe
+C:\Users\kamal\source\repos\LINQ\LINQ\obj\Debug\LINQ.pdb
+C:\Users\kamal\source\repos\LINQ\LINQ\obj\Debug\LINQ.exe.config

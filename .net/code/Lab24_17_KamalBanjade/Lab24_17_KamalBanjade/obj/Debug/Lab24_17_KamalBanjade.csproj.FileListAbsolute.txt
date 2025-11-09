@@ -1,0 +1,13 @@
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\bin\Debug\Lab24_17_KamalBanjade.exe.config
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\bin\Debug\Lab24_17_KamalBanjade.exe
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\bin\Debug\Lab24_17_KamalBanjade.pdb
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\bin\Debug\EntityFramework.dll
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\bin\Debug\EntityFramework.xml
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\obj\Debug\Lab24_17_KamalBanjade.csproj.AssemblyReference.cache
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\obj\Debug\Lab24_17_KamalBanjade.csproj.CoreCompileInputs.cache
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\obj\Debug\Lab24_17.BDF28699.Up2Date
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\obj\Debug\Lab24_17_KamalBanjade.exe
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\obj\Debug\Lab24_17_KamalBanjade.pdb
+C:\Users\kamal\source\repos\Lab24_17_KamalBanjade\Lab24_17_KamalBanjade\obj\Debug\Lab24_17_KamalBanjade.exe.config
